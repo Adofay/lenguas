@@ -1,0 +1,373 @@
+ERROR - 2025-07-30 08:33:12 --> Error connecting to the database: mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\prueba\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\prueba\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'test', 3306, '', 0)
+#1 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\prueba\app\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT \r\n      ...')
+#4 C:\xampp\htdocs\prueba\app\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+#5 C:\xampp\htdocs\prueba\system\CodeIgniter.php(933): App\Controllers\LexController->list()
+#6 C:\xampp\htdocs\prueba\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+#7 C:\xampp\htdocs\prueba\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\prueba\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\prueba\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\prueba\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\prueba\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\prueba\app\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT \r\n      ...')
+#3 C:\xampp\htdocs\prueba\app\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+#4 C:\xampp\htdocs\prueba\system\CodeIgniter.php(933): App\Controllers\LexController->list()
+#5 C:\xampp\htdocs\prueba\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+#6 C:\xampp\htdocs\prueba\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\prueba\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\prueba\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\prueba\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2025-07-30 08:33:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 3 APPPATH\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-07-30 08:40:02 --> Error connecting to the database: mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\prueba\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\prueba\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'test', 3306, '', 0)
+#1 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\prueba\app\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT \r\n      ...')
+#4 C:\xampp\htdocs\prueba\app\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+#5 C:\xampp\htdocs\prueba\system\CodeIgniter.php(933): App\Controllers\LexController->list()
+#6 C:\xampp\htdocs\prueba\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+#7 C:\xampp\htdocs\prueba\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\prueba\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\prueba\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\prueba\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\prueba\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\prueba\app\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT \r\n      ...')
+#3 C:\xampp\htdocs\prueba\app\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+#4 C:\xampp\htdocs\prueba\system\CodeIgniter.php(933): App\Controllers\LexController->list()
+#5 C:\xampp\htdocs\prueba\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+#6 C:\xampp\htdocs\prueba\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\prueba\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\prueba\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\prueba\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2025-07-30 08:40:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 3 APPPATH\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-07-30 09:50:45 --> mysqli_sql_exception: Table 'test.actividades' doesn't exist in C:\Xampp\htdocs\prueba\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Xampp\htdocs\prueba\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT \r\n      ...', 0)
+#1 C:\Xampp\htdocs\prueba\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n      ...')
+#2 C:\Xampp\htdocs\prueba\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n      ...')
+#3 C:\Xampp\htdocs\prueba\app\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT \r\n      ...')
+#4 C:\Xampp\htdocs\prueba\app\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+#5 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(933): App\Controllers\LexController->list()
+#6 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+#7 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Xampp\htdocs\prueba\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Xampp\htdocs\prueba\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Xampp\htdocs\prueba\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-07-30 09:50:46 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'test.actividades' doesn't exist
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 2 APPPATH\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-30 09:50:46 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'test.actividades' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 3 APPPATH\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 4 APPPATH\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-30 09:50:46 --> [Caused by] mysqli_sql_exception: Table 'test.actividades' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 4 APPPATH\Models\EventosModel.php(53): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t1.id_area = 69 and t8.id_periodo = 20261 and t8.tipo = \'SEM\'')
+ 5 APPPATH\Controllers\LexController.php(22): App\Models\EventosModel->getreporte()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-30 09:52:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-30 09:53:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-30 09:53:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-30 09:53:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-30 09:54:07 --> ErrorException: Undefined array key "id_evento"
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 APPPATH\Models\EventosModel.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 90)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('21', 'mash881188987')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-30 10:32:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-30 10:32:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-30 10:35:50 --> ErrorException: Undefined array key "id_evento"
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 97.
+ 1 APPPATH\Models\EventosModel.php(97): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 97)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('21', 'mash881188987')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-30 11:00:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-30 11:01:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-30 11:02:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

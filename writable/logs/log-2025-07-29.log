@@ -1,0 +1,440 @@
+CRITICAL - 2025-07-29 10:03:58 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 160.
+ 1 APPPATH\Views\lex\lista.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 160)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:11:11 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 160.
+ 1 APPPATH\Views\lex\lista.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 160)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:11:12 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 160.
+ 1 APPPATH\Views\lex\lista.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 160)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:18:09 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 159.
+ 1 APPPATH\Views\lex\lista.php(159): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 159)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:31:14 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 159.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:32:34 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 160.
+ 1 APPPATH\Views\lex\lista.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 160)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:35:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/cabecera.php"
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/cabecera.php')
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layout/cabecera', [], true)
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:36:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/cabecera.php"
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/cabecera.php')
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layout/cabecera', [], true)
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:37:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/cabecera.php"
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/cabecera.php')
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layout/cabecera', [], true)
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:37:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/cabecera.php"
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/cabecera.php')
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layout/cabecera', [], true)
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:37:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/cabecera.php"
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/cabecera.php')
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layout/cabecera', [], true)
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:37:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/cabecera.php"
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/cabecera.php')
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layout/cabecera', [], true)
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:46:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/cabecera.php"
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/cabecera.php')
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layout/cabecera', [], true)
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 10:46:13 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/cabecera.php"
+[Method: GET, Route: lenguas]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/cabecera.php')
+ 2 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layout/cabecera', [], true)
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 10:47:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 10:47:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 10:47:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:18:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:18:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:19:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:28:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:36:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:38:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:39:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:39:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:40:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:51:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:59:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:59:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 11:59:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:08:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-29 12:11:46 --> ErrorException: Undefined variable $id_evento
+[Method: GET, Route: eventos/editar/22/24]
+in APPPATH\Views\lex\lista.php on line 106.
+ 1 APPPATH\Views\lex\lista.php(106): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_evento', 'C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 106)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(253): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('22', '24')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 12:12:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:27:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:27:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:31:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-29 12:31:43 --> Error: Call to a member function insert() on array
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Controllers\LexController.php on line 303.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 12:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:34:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:34:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:35:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:35:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:35:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:35:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:40:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:40:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:43:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:44:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:45:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:47:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:55:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:57:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:58:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 12:59:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 13:00:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-29 13:05:11 --> ErrorException: Undefined array key "id_espacio_1"
+[Method: GET, Route: eventos/editar/22/24]
+in APPPATH\Views\lex\lista.php on line 287.
+ 1 APPPATH\Views\lex\lista.php(287): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_espacio_1"', 'C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 287)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(253): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('22', '24')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 13:05:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 13:05:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 13:07:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 13:08:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 13:11:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 13:12:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 13:13:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 13:41:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-29 13:41:59 --> ErrorException: Undefined variable $db
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 74.
+ 1 APPPATH\Models\EventosModel.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $db', 'C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 74)
+ 2 APPPATH\Models\EventosModel.php(83): App\Models\EventosModel->getideventoprof('53')
+ 3 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-07-29 13:42:42 --> mysqli_sql_exception: Table 'test.profesores_evento' doesn't exist in C:\xampp\htdocs\prueba\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\prueba\system\Database\MySQLi\Connection.php(327): mysqli->query('select id_event...', 0)
+#1 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('select id_event...')
+#2 C:\xampp\htdocs\prueba\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('select id_event...')
+#3 C:\xampp\htdocs\prueba\app\Models\EventosModel.php(75): CodeIgniter\Database\BaseConnection->query('select id_event...')
+#4 C:\xampp\htdocs\prueba\app\Models\EventosModel.php(84): App\Models\EventosModel->getideventoprof('53')
+#5 C:\xampp\htdocs\prueba\app\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+#6 C:\xampp\htdocs\prueba\system\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+#7 C:\xampp\htdocs\prueba\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+#8 C:\xampp\htdocs\prueba\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\prueba\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\prueba\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\prueba\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-07-29 13:42:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'test.profesores_evento' doesn't exist
+[Method: POST, Route: eventos/actualizar]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Models\EventosModel.php(75): CodeIgniter\Database\BaseConnection->query('select id_evento from profesores_evento where id_evento=53;')
+ 2 APPPATH\Models\EventosModel.php(84): App\Models\EventosModel->getideventoprof('53')
+ 3 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 13:42:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'test.profesores_evento' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('select id_evento from profesores_evento where id_evento=53;')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('select id_evento from profesores_evento where id_evento=53;')
+ 3 APPPATH\Models\EventosModel.php(75): CodeIgniter\Database\BaseConnection->query('select id_evento from profesores_evento where id_evento=53;')
+ 4 APPPATH\Models\EventosModel.php(84): App\Models\EventosModel->getideventoprof('53')
+ 5 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 13:42:43 --> [Caused by] mysqli_sql_exception: Table 'test.profesores_evento' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('select id_evento from profesores_evento where id_evento=53;', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('select id_evento from profesores_evento where id_evento=53;')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('select id_evento from profesores_evento where id_evento=53;')
+ 4 APPPATH\Models\EventosModel.php(75): CodeIgniter\Database\BaseConnection->query('select id_evento from profesores_evento where id_evento=53;')
+ 5 APPPATH\Models\EventosModel.php(84): App\Models\EventosModel->getideventoprof('53')
+ 6 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 14:08:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 14:09:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-29 14:09:04 --> ErrorException: Undefined array key "id_evento"
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 APPPATH\Models\EventosModel.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 90)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'mash881188987')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 14:11:13 --> ErrorException: Undefined array key "id_evento"
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 APPPATH\Models\EventosModel.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 90)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'mash881188987')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 14:11:22 --> ErrorException: Undefined array key "id_evento"
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 APPPATH\Models\EventosModel.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 90)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'mash881188987')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 14:12:10 --> ErrorException: Undefined array key 1
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 APPPATH\Models\EventosModel.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 1', 'C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 90)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 14:12:10 --> ErrorException: Undefined array key 1
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 APPPATH\Models\EventosModel.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 1', 'C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 90)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 14:12:23 --> ParseError: syntax error, unexpected token ";"
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\EventosModel')
+ 3 APPPATH\Controllers\LexController.php(275): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\EventosModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 14:15:25 --> ErrorException: Undefined array key "id_evento"
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 APPPATH\Models\EventosModel.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 90)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 14:15:52 --> ErrorException: Undefined array key "$id_evento"
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 90.
+ 1 APPPATH\Models\EventosModel.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "$id_evento"', 'C:\\xampp\\htdocs\\prueba\\app\\Models\\EventosModel.php', 90)
+ 2 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 14:17:38 --> Error: Call to a member function getVar() on null
+[Method: POST, Route: eventos/actualizar]
+in APPPATH\Models\EventosModel.php on line 85.
+ 1 APPPATH\Controllers\LexController.php(303): App\Models\EventosModel->actprof('53', 'soft559835845')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->actualizarevent()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 14:25:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

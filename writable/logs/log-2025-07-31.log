@@ -1,0 +1,395 @@
+DEBUG - 2025-07-31 09:17:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 09:24:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 09:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 09:34:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 10:30:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 10:39:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 10:40:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 10:40:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 10:41:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 11:15:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 11:15:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 12:00:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 12:02:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 12:03:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 12:03:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 12:03:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 12:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 12:57:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:05:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-31 13:12:17 --> ErrorException: Undefined array key "prf_ap_paternno prf_ap_maternoprf_nombre"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 161.
+ 1 APPPATH\Views\lex\lista.php(161): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "prf_ap_paternno prf_ap_maternoprf_nombre"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 161)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(253): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-31 13:13:00 --> ErrorException: Undefined array key "prf_nombre"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 161.
+ 1 APPPATH\Views\lex\lista.php(161): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "prf_nombre"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 161)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(253): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-31 13:14:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:22:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:22:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:22:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-31 13:24:38 --> ErrorException: Undefined array key "prf_nombre"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "prf_nombre"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(253): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-31 13:24:41 --> ErrorException: Undefined array key "prf_nombre"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "prf_nombre"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(253): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-31 13:25:59 --> ErrorException: Undefined array key "prf_nombre"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "prf_nombre"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(253): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-31 13:26:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:30:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:30:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:31:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:33:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:33:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:41:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:54:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:54:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:55:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:57:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:58:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 13:58:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 14:15:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 14:15:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-31 14:20:48 --> mysqli_sql_exception: Unknown column 't2.id_eventos' in 'where clause' in C:\Xampp\htdocs\prueba\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Xampp\htdocs\prueba\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT \r\n      ...', 0)
+#1 C:\Xampp\htdocs\prueba\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n      ...')
+#2 C:\Xampp\htdocs\prueba\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n      ...')
+#3 C:\Xampp\htdocs\prueba\app\Models\EventosModel.php(97): CodeIgniter\Database\BaseConnection->query('SELECT \r\n      ...')
+#4 C:\Xampp\htdocs\prueba\app\Controllers\LexController.php(240): App\Models\EventosModel->getEvento('35')
+#5 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+#6 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+#7 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Xampp\htdocs\prueba\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Xampp\htdocs\prueba\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Xampp\htdocs\prueba\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-07-31 14:20:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 't2.id_eventos' in 'where clause'
+[Method: GET, Route: eventos/editar/35/26]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Models\EventosModel.php(97): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_eventos = 35')
+ 2 APPPATH\Controllers\LexController.php(240): App\Models\EventosModel->getEvento('35')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-31 14:20:48 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 't2.id_eventos' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_eventos = 35')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_eventos = 35')
+ 3 APPPATH\Models\EventosModel.php(97): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_eventos = 35')
+ 4 APPPATH\Controllers\LexController.php(240): App\Models\EventosModel->getEvento('35')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-31 14:20:48 --> [Caused by] mysqli_sql_exception: Unknown column 't2.id_eventos' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_eventos = 35', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_eventos = 35')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_eventos = 35')
+ 4 APPPATH\Models\EventosModel.php(97): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_modulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_eventos = 35')
+ 5 APPPATH\Controllers\LexController.php(240): App\Models\EventosModel->getEvento('35')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-31 14:21:14 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-31 14:21:25 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 171.
+ 1 APPPATH\Views\lex\lista.php(171): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 171)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-31 14:22:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 14:22:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-31 14:22:55 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 171.
+ 1 APPPATH\Views\lex\lista.php(171): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 171)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-31 14:23:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-31 14:26:18 --> ErrorException: Undefined variable $rfc
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 252.
+ 1 APPPATH\Views\lex\lista.php(252): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $rfc', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 252)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-31 14:27:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-31 14:27:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

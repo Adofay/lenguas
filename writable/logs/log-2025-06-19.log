@@ -1,0 +1,128 @@
+DEBUG - 2025-06-19 09:00:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-19 09:00:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-06-19 09:01:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-06-19 09:52:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "plantilla.php"
+[Method: GET, Route: prestador]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('plantilla.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantilla', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantilla')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 09:56:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "plantilla.php"
+[Method: GET, Route: plantilla]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('plantilla.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantilla', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantilla')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 09:57:32 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "plantilla.php"
+[Method: GET, Route: plantilla]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('plantilla.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantilla', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantilla')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 09:57:55 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "plantilla.php"
+[Method: GET, Route: plantilla]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('plantilla.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantilla', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantilla')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 10:04:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "plantilla.php"
+[Method: GET, Route: plantilla]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('plantilla.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantilla', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantilla')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 10:04:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "plantilla.php"
+[Method: GET, Route: plantilla]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('plantilla.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantilla', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantilla')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 10:09:01 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "plantilla.php"
+[Method: GET, Route: plantilla]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('plantilla.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantilla', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantilla')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 10:10:48 --> ParseError: syntax error, unexpected token "echo"
+[Method: GET, Route: plantilla]
+in APPPATH\Views\plantila.php on line 3.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantila', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantila')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 10:10:49 --> ParseError: syntax error, unexpected token "echo"
+[Method: GET, Route: plantilla]
+in APPPATH\Views\plantila.php on line 3.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantila', [], true)
+ 3 APPPATH\Controllers\Prestador_Controller.php(13): view('plantila')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-06-19 10:11:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layouts/pain.php"
+[Method: GET, Route: plantilla]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layouts/pain.php')
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layouts/pain.php', null, true)
+ 3 APPPATH\Views\layouts\main.php(15): CodeIgniter\View\View->include('layouts/pain.php')
+ 4 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\layouts\\main.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('layouts/main', [], true)
+ 7 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('plantila', [], true)
+ 8 APPPATH\Controllers\Prestador_Controller.php(13): view('plantila')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Prestador_Controller->plantilla()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Prestador_Controller))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

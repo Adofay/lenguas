@@ -1,0 +1,689 @@
+CRITICAL - 2025-08-01 08:52:14 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 172.
+ 1 APPPATH\Views\lex\lista.php(172): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 172)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-08-01 09:11:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 09:12:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 09:13:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 09:14:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-08-01 09:24:06 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 167.
+ 1 APPPATH\Views\lex\lista.php(167): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 167)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:27:46 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 167.
+ 1 APPPATH\Views\lex\lista.php(167): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 167)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:29:17 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 167.
+ 1 APPPATH\Views\lex\lista.php(167): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 167)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:45:13 --> ErrorException: Undefined variable $evento
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 166.
+ 1 APPPATH\Views\lex\lista.php(166): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $evento', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 166)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:46:35 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 169.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-08-01 09:47:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-08-01 09:48:38 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 169.
+ 1 APPPATH\Views\lex\lista.php(169): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 169)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:54:04 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:55:39 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:55:43 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:55:45 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:55:46 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:55:47 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:55:47 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:55:48 --> ErrorException: Undefined array key "id_evento"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 168.
+ 1 APPPATH\Views\lex\lista.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_evento"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 168)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:58:43 --> ErrorException: Undefined array key "fecha_inicio"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 173.
+ 1 APPPATH\Views\lex\lista.php(173): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fecha_inicio"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 173)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:58:59 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 173.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 09:59:31 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: lenguas]
+in APPPATH\Views\lex\lista.php on line 173.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(30): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->list()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-08-01 10:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-08-01 10:00:24 --> ErrorException: Undefined array key "fecha_inicio"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 173.
+ 1 APPPATH\Views\lex\lista.php(173): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fecha_inicio"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 173)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:09:27 --> ErrorException: Undefined array key "fecha_inicio"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 178.
+ 1 APPPATH\Views\lex\lista.php(178): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fecha_inicio"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 178)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:10:00 --> ErrorException: Attempt to read property "fecha_inicio" on array
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 178.
+ 1 APPPATH\Views\lex\lista.php(178): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "fecha_inicio" on array', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 178)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:10:43 --> ErrorException: Undefined array key "fecha_inicio"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 178.
+ 1 APPPATH\Views\lex\lista.php(178): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fecha_inicio"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 178)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:12:21 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 178.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:12:50 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 179.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:13:08 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 181.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:14:16 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 181.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:14:18 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 181.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 4 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:15:36 --> ErrorException: Undefined array key "rfc"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 187.
+ 1 APPPATH\Views\lex\lista.php(187): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "rfc"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 187)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-01 10:16:59 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)...' at line 15 in C:\Xampp\htdocs\prueba\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Xampp\htdocs\prueba\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT \r\n      ...', 0)
+#1 C:\Xampp\htdocs\prueba\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n      ...')
+#2 C:\Xampp\htdocs\prueba\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n      ...')
+#3 C:\Xampp\htdocs\prueba\app\Models\EventosModel.php(98): CodeIgniter\Database\BaseConnection->query('SELECT \r\n      ...')
+#4 C:\Xampp\htdocs\prueba\app\Controllers\LexController.php(240): App\Models\EventosModel->getEvento('35')
+#5 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+#6 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+#7 C:\Xampp\htdocs\prueba\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Xampp\htdocs\prueba\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Xampp\htdocs\prueba\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Xampp\htdocs\prueba\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-08-01 10:16:59 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)...' at line 15
+[Method: GET, Route: eventos/editar/35/26]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 APPPATH\Models\EventosModel.php(98): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_mod  ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_evento = 35')
+ 2 APPPATH\Controllers\LexController.php(240): App\Models\EventosModel->getEvento('35')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:16:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)...' at line 15
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_mod  ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_evento = 35')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_mod  ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_evento = 35')
+ 3 APPPATH\Models\EventosModel.php(98): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_mod  ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_evento = 35')
+ 4 APPPATH\Controllers\LexController.php(240): App\Models\EventosModel->getEvento('35')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:16:59 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)...' at line 15
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_mod  ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_evento = 35', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_mod  ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_evento = 35')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_mod  ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_evento = 35')
+ 4 APPPATH\Models\EventosModel.php(98): CodeIgniter\Database\BaseConnection->query('SELECT 
+                t1.id_grupo, t1.id_actividad,
+                c1.nomdia, t2.h_inicio, t2.h_termino, t2.fecha_inicio, t2.fecha_termino, t2.id_evento,
+                t3.nombre as espacio, 
+                t4.mod_nombre, 
+                t5.grp_clave,    
+                t7.comp_nombre, 
+                t8.nombre AS periodo, 
+                t9.rfc,
+                t10.prf_ap_paterno, t10.prf_ap_materno, t10.prf_nombre
+            FROM 
+                actividades t1
+                LEFT JOIN eventos t2 USING (id_actividad)
+                LEFT JOIN espacios t3 USING (id_espacio)
+                JOIN modulos t4 USING (cve_mod  ulo, id_area)
+                LEFT JOIN grupos t5 USING (id_grupo, id_area)
+                JOIN areas t6 USING (id_area)
+                JOIN componentes t7 USING (id_componente, id_area)
+                JOIN periodos t8 USING (id_periodo, tipo)
+                LEFT JOIN profesores_eventos t9 USING (id_evento)
+                LEFT JOIN profesores t10 USING (rfc)
+                LEFT JOIN dias c1 USING (dia) 
+            where t2.id_evento = 35')
+ 5 APPPATH\Controllers\LexController.php(240): App\Models\EventosModel->getEvento('35')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:18:36 --> ErrorException: Undefined array key "rfc"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 187.
+ 1 APPPATH\Views\lex\lista.php(187): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "rfc"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 187)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-08-01 10:25:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-08-01 10:30:43 --> ErrorException: Undefined array key "dia"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 185.
+ 1 APPPATH\Views\lex\lista.php(185): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "dia"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 185)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(252): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-01 10:32:07 --> ErrorException: Undefined array key "id_espacio"
+[Method: GET, Route: eventos/editar/35/26]
+in APPPATH\Views\lex\lista.php on line 193.
+ 1 APPPATH\Views\lex\lista.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_espacio"', 'C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Xampp\\htdocs\\prueba\\app\\Views\\lex\\lista.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('lex/lista', [], true)
+ 5 APPPATH\Controllers\LexController.php(253): view('lex/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LexController->editar('35', '26')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LexController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-08-01 10:34:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 11:29:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 11:29:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 11:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 11:29:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 11:42:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 11:42:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:01:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:01:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:01:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:04:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:04:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:05:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:06:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:08:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:14:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:14:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:15:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:15:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:15:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:15:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:16:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:19:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:29:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-01 12:30:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
